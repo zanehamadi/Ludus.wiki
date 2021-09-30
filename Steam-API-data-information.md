@@ -106,6 +106,6 @@ Thank you for finding interest and taking the time out of your day to read this 
 
 Visit Steam's public API documentation if you want to try out fetching data for yourself! : https://steamcommunity.com/dev
 
-Disclaimer(please don't sue me): I am in no way associated with Steam, and in no way is my relationship with Steam a employee-employer relationship. I simply used the public data that they provide to everyone to create a fun website. 
+Disclaimer (please don't sue me): I am in no way associated with Steam, and in no way is my relationship with Steam a employee-employer relationship. I simply used the public data that they provide to everyone to create a fun website. 
 
 
