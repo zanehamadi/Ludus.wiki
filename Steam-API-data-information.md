@@ -53,6 +53,36 @@ I then had to filter through any duplicates. Since VSC codes was crashing, I ass
 
 ![Formatting](https://i.imgur.com/S1hJ0xV.png)
 
-This concluded the primary data for all the games, but I still had a couple of things to do, the associations. 
+This concluded the primary data for all the games, but I still had a couple of things to do.
+
+I now needed to store the genres and categories for the games.
+
+
+Getting the Genres with no duplicates
+
+![Genres](https://i.imgur.com/3j4myhG.png)
+
+
+Getting the categories with no duplicates(wish I used Set here as well)
+
+![Categories](https://i.imgur.com/EhoMvQr.png)
+
+
+### Now that I had the categories and genres, I then had to deal with associations for my data tables.
+
+Screenshot associations: 
+
+![Screenshots](https://i.imgur.com/L790jgA.png)
+
+Category associations, this was extremely demoralizing since on my initial fetch, I didn't store the categories. When dealing with big fetch calls, make sure you plan ahead. 
+
+![Category Assosications](https://i.imgur.com/YkVKPOU.png)
+
+Genre associations
+
+![Genre Associations](https://i.imgur.com/1ORcDI0.png) 
+
+
+
 
 
