@@ -63,7 +63,7 @@ Getting the Genres with no duplicates
 ![Genres](https://i.imgur.com/3j4myhG.png)
 
 
-Getting the categories with no duplicates(wish I used Set here as well)
+Getting the categories with no duplicates (wish I used Set here as well)
 
 ![Categories](https://i.imgur.com/EhoMvQr.png)
 
