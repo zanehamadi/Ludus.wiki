@@ -1,0 +1,1 @@
+# How I got the data from Steam's public API.
