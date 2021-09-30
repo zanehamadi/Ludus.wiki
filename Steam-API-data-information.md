@@ -84,5 +84,15 @@ Genre associations
 
 
 
+### End results
 
+This completed my fetches to the Steam API. This 100% could have been done much more clean and efficiently, but that is what becoming a developer is all about right? Trying something for the first time, reading up on it, doing it, failing multiple times, and then learning from it. This was the first time I've ever made fetch calls to a 3rd party API in general, so I am excited to try again with a more clean and efficient code. What an experience it has been.
+
+
+### Bonus code snippets:
+
+Funny tidbit, since I was appending to a file, and didn't set a hard limit of how much data I wanted to grab, I had a JSON file missing a closing bracket. When I tried to add a bracket to this file, it crashed my entire VSC. So I made a goofy function to append a bracket to the file(it worked!)
+
+
+![bracket snippet](https://i.imgur.com/RdQEJay.png)
 
