@@ -91,7 +91,7 @@ This completed my fetches to the Steam API. This 100% could have been done much 
 
 ### Bonus code snippets:
 
-Funny tidbit, since I was appending to a file, and didn't set a hard limit of how much data I wanted to grab, I had a JSON file missing a closing bracket. When I tried to add a bracket to this file, it crashed my entire VSC. So I made a goofy function to append a bracket to the file(it worked!)
+Funny tidbit, since I was appending to a file, and didn't set a hard limit of how much data I wanted to grab, I had a JSON file missing a closing bracket. When I tried to add a bracket to this file, it crashed my entire VSC. So I made a goofy function to append a bracket to the file (it worked!)
 
 
 ![bracket snippet](https://i.imgur.com/RdQEJay.png)
