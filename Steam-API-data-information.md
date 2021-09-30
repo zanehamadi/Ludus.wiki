@@ -96,3 +96,8 @@ Funny tidbit, since I was appending to a file, and didn't set a hard limit of ho
 
 ![bracket snippet](https://i.imgur.com/RdQEJay.png)
 
+
+Quick snippet of one of the JSON files I created, it wasn't pretty, but boy did it get the job done :
+
+![JSON](https://i.imgur.com/U7IS3ds.png)
+
