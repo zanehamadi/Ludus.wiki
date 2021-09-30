@@ -25,7 +25,7 @@ This is how I got the game information as a whole. Since Steam limits users to r
 
 ![timer](https://i.imgur.com/7e1vxB4.png)
 
-This made the data fetching a lot easier, as it wouldn't trigger the automated system to stop me getting information.(most of the time)
+This made the data fetching a lot easier, as it wouldn't trigger the automated system to stop me getting information (most of the time.)
 
 Next was the important fetch, where I was actually grabbing game information from the API
 
