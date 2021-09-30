@@ -38,7 +38,7 @@ Filesystem was extremely useful here for multiple reasons, it allowed me to:
 - kept running the fetch since Node is still on, so even when the application crashed, node would still run the fetch calls in the background, and FS will write the formatted response in a new file.
 
 
-### After I settled with the amount of data I wanted (I wish I could have done more, but you know, time restrictions) I then had to filter through the JSON. 
+### After I settled with the amount of data I wanted (I wish I could have done more, but you know, time restrictions.) I then had to filter through the JSON. 
 
 Since this website is a project I needed to present in class, I had to filter through any NSFW content that was lurking within this massive file. I expect to undo this filter after I graduate, as the purpose for the website is to find ANY game on Steam, but for the purpose of the presentation, and for the sake of my grader's humanity, I filtered through any and all content that was sexually explicit. 
 
