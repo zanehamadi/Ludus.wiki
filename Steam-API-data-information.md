@@ -101,3 +101,11 @@ Quick snippet of one of the JSON files I created, it wasn't pretty, but boy did 
 
 ![JSON](https://i.imgur.com/U7IS3ds.png)
 
+
+Thank you for finding interest and taking the time out of your day to read this article. It isn't the most fun information for a lot of people, but I hope I tried to make it somewhat enjoyable to read. This took a lot of learning, from learning the Steam API to learning how to write to a file on JS. But that is one of the beauties of programming, you always learn, and always find new things to do. 
+
+Visit Steam's public API documentation if you want to try out fetching data for yourself! : https://steamcommunity.com/dev
+
+Disclaimer(please don't sue me): I am in no way associated with Steam, and in no way is my relationship with Steam a employee-employer relationship. I simply used the public data that they provide to everyone to create a fun website. 
+
+
